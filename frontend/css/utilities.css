@@ -1,0 +1,9 @@
+/* Small single-purpose helpers. */
+.mt-0 { margin-top: 0; }
+.mt-1 { margin-top: 8px; }
+.mt-2 { margin-top: var(--gap-large); }
+.mb-1 { margin-bottom: 8px; }
+.text-right { text-align: right; }
+.nowrap { white-space: nowrap; }
+.inline-form { display: inline; }
+.hidden { display: none !important; }

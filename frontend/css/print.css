@@ -1,0 +1,9 @@
+/* Print: only the page content (used for prescriptions, FR-5.5). */
+.topbar, .sidebar, .footer, .page-actions, .no-print, .back-link, .toast-area, .skip-link { display: none !important; }
+body { background: #ffffff; }
+.content { padding: 0; }
+.prescription { border: none; padding: 0; box-shadow: none; border-radius: 0; }
+.panel, .table-wrap, .stat, .filters { box-shadow: none !important; }
+.topbar { position: static; }
+.page-header { border: none; }
+a { color: inherit; text-decoration: none; }

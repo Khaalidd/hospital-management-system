@@ -1,0 +1,62 @@
+/*
+ * Design tokens. Modern, calm clinical palette: cool slate neutrals, a deep
+ * navy brand colour, a clear blue accent and soft status tints.
+ * System font stack only, so the app works offline with no web fonts.
+ */
+:root {
+  --font-family: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system,
+    BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-size: 14px;
+  --font-size-small: 12.5px;
+  --font-size-title: 22px;
+  --font-size-heading: 15px;
+  --line-height: 1.5;
+
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+  --color-bg: #f4f6fa;
+  --color-surface: #ffffff;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+  --color-strip: #f8fafc;          /* panel and table header strips */
+  --color-row-alt: #fbfcfe;
+  --color-row-hover: #f1f5fd;
+
+  --color-navy: #1e3a8a;
+  --color-navy-dark: #172e6e;
+  --color-blue: #2563eb;
+  --color-blue-light: #e8effd;
+  --color-link: #1d4ed8;
+
+  --color-green: #15803d;
+  --color-green-dark: #166534;
+  --color-green-light: #e8f6ed;
+  --color-amber: #a16207;
+  --color-amber-light: #fdf4dc;
+  --color-red: #dc2626;
+  --color-red-dark: #b91c1c;
+  --color-red-light: #fdecec;
+  --color-grey-light: #f1f5f9;
+
+  --color-sidebar: #ffffff;
+  --color-sidebar-active: #e8effd;
+
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08), 0 2px 4px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 20px 40px rgba(15, 23, 42, 0.18), 0 4px 12px rgba(15, 23, 42, 0.08);
+
+  --gap: 14px;
+  --gap-large: 22px;
+  --sidebar-width: 232px;
+  --topbar-height: 68px;
+
+  --transition: 150ms ease;
+  --focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.25);
+  --focus: 2px solid var(--color-blue);
+}
